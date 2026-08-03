@@ -1,55 +1,92 @@
+# 🚀 AI & Space News Agent (n8n)
 
-# AI News Agent (n8n)
+An automated AI-powered news agent built with **n8n** that fetches the latest **Artificial Intelligence** and **Space** news, intelligently selects the most important stories, summarizes them using **Google Gemini**, and emails a professional daily news digest.
 
-An automated AI-powered news agent built with **n8n** that fetches the latest Artificial Intelligence news, summarizes the top stories using **Google Gemini**, and emails a clean daily digest.
+---
 
-## Features
+# ✨ Features
 
 - ⏰ Runs automatically every day
-- 📰 Fetches AI news from Google News RSS
-- 📊 Selects the top 5 news articles
+- 🤖 Fetches the latest AI news from Google News RSS
+- 🚀 Fetches the latest Space news from RSS feeds
+- 📰 Selects the Top 5 AI news articles
+- 🛰️ Selects the Top 5 Space news articles
+- 📊 Prioritizes breaking news and major announcements
 - 🤖 Uses Google Gemini to generate concise summaries
-- ✨ Creates a clean HTML email
+- 🔥 Highlights the biggest AI trend of the day
+- 🛰️ Highlights the biggest Space trend of the day
+- ✨ Generates a clean HTML email
 - 📧 Sends the report directly to Gmail
 
 ---
 
-## Workflow
+# 🏗 Workflow
 
 ```text
 Schedule Trigger
         │
         ▼
-Google News RSS Feed
-        │
-        ▼
-Limit (Top 5 Articles)
-        │
-        ▼
-Aggregate Articles
-        │
-        ▼
-Google Gemini
-        │
-        ▼
-Generate HTML Summary
-        │
-        ▼
-Send Gmail
+ ┌───────────────┬────────────────┐
+ │               │
+ ▼               ▼
+AI News RSS   Space News RSS
+ │               │
+ ▼               ▼
+Limit (Top 5) Limit (Top 5)
+ │               │
+ └───────┬───────┘
+         ▼
+      Merge News
+         │
+         ▼
+ Aggregate Articles
+         │
+         ▼
+ Google Gemini AI
+         │
+         ▼
+ Generate HTML Summary
+         │
+         ▼
+ Send Gmail
 ```
 
 ---
 
-## Technologies Used
+# 🛠 Technologies Used
 
 - n8n
 - Google News RSS
+- Space News RSS
 - Google Gemini API
 - Gmail API
 
 ---
 
-## Prerequisites
+# 🌍 News Sources
+
+## 🤖 AI News
+
+- Google AI
+- OpenAI
+- Anthropic
+- Microsoft AI
+- Meta AI
+- xAI
+- Hugging Face
+
+## 🚀 Space News
+
+- NASA
+- ESA
+- ISRO
+- SpaceX
+- Blue Origin
+- Space.com
+
+---
+
+# 📋 Prerequisites
 
 Before importing the workflow, configure:
 
@@ -59,78 +96,146 @@ Before importing the workflow, configure:
 
 ---
 
-## Installation
+# ⚙️ Installation
 
-1. Clone this repository
+## 1. Clone this repository
 
 ```bash
-git clone https://github.com/your-username/ai-news-agent.git
+git clone https://github.com/your-username/ai-space-news-agent.git
 ```
 
-2. Open n8n
+## 2. Open n8n
 
-3. Import
+Import:
 
 ```
-News Agent.json
+AI Space News Agent.json
 ```
 
-4. Configure your credentials
+## 3. Configure your credentials
 
 - Google Gemini API
 - Gmail OAuth2
 
-5. Activate the workflow
+## 4. Configure your RSS feeds
+
+- AI News RSS
+- Space News RSS
+
+## 5. Activate the workflow
+
+The workflow will automatically run according to your schedule.
 
 ---
 
-## Output
+# 📧 Output
 
-Every day you'll receive an email containing:
+Every day you'll receive a professional HTML email containing:
 
-- Top 5 AI News
-- Two-line summary for each article
+## 📰 Top 5 AI News
+
+Each article includes:
+
+- Title
+- Two-line summary
 - Why the news matters
-- Link to the original article
-- Biggest AI Trend of the day
+- Read Full Article link
 
 ---
 
-## Repository Structure
+## 🚀 Top 5 Space News
+
+Each article includes:
+
+- Title
+- Two-line summary
+- Why the news matters
+- Read Full Article link
+
+---
+
+## 🔥 Biggest AI Trend
+
+A short summary of the most significant AI trend of the day.
+
+---
+
+## 🛰️ Biggest Space Trend
+
+A short summary of the most significant Space trend of the day.
+
+---
+
+# 📁 Repository Structure
 
 ```
 .
-├── News Agent.json
+├── AI Space News Agent.json
 ├── README.md
-└── LICENSE
+├── LICENSE
+└── screenshots/
+    ├── workflow.png
+    ├── email-output.png
+    └── gmail-output.png
 ```
 
 ---
 
-## Customization
+# ⚙️ Customization
 
-You can easily change:
+You can easily customize:
 
-- RSS feed
+- RSS feeds
 - Number of articles
 - Email recipient
 - Schedule
 - AI prompt
 - AI model
+- HTML email template
+- News categories
 
 ---
 
-## Example Output
+# 📰 Example Email
 
-- 📰 Top 5 AI News
-- Article summaries
+## 🤖 Today's Top 5 AI News
+
+- AI article summaries
 - Why each story matters
-- Daily AI trend
-- Clickable article links
+- Read Full Article links
+
+🔥 Biggest AI Trend
 
 ---
 
-## Contributing
+## 🚀 Today's Top 5 Space News
+
+- Space article summaries
+- Why each story matters
+- Read Full Article links
+
+🛰️ Biggest Space Trend
+
+---
+
+# 💡 Future Improvements
+
+- Cybersecurity News
+- Programming News
+- Robotics News
+- Startup News
+- Finance News
+- Quantum Computing News
+- Cryptocurrency News
+- Telegram Notifications
+- Slack Integration
+- Discord Notifications
+- Microsoft Teams Integration
+- AI Voice News Briefing
+
+---
+
+# 🤝 Contributing
 
 Pull requests and improvements are welcome.
 
@@ -138,12 +243,12 @@ If you find a bug or have an idea, feel free to open an issue.
 
 ---
 
-## Support
+# ⭐ Support
 
 If you found this project useful, consider giving it a ⭐ on GitHub.
 
 ---
 
-## 📄 License
+# 📄 License
 
 This project is licensed under the MIT License.
